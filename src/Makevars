@@ -1,0 +1,4 @@
+## Package uses RcppArmadillo for linear algebra
+## No OpenMP to avoid conflicts with R's parallel package
+PKG_CXXFLAGS = -DARMA_NO_DEBUG
+PKG_LIBS = $(LAPACK_LIBS) $(BLAS_LIBS) $(FLIBS)
